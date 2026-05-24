@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco Bazar</title>
+    <!-- Meta Tags -->
+    <meta name="description"
+        content="Eco Bazar is an online marketplace dedicated to providing eco-friendly products and promoting sustainable living.">
+
+
+    <!-- Favicon Here-->
+    <link rel="shortcut icon" href="./assets/images/Favicon.png" type="image/x-icon">
+    <!-- Slick CSS -->
+    <link rel="stylesheet" href="./assets/css/slick.min.css">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <!-- Main Style CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+</head>
+
+
+<body>
+
+    <!-- *Header Part Start -->
+
+    <header>
+        <!-- Location Block -->
+        <div class="header-top">
+            <div class="container">
+                <div class="row justify-content-between align-items-center">
+                    <div class="location col-lg-4 d-flex align-items-center justify-content-start gap-2">
+                        <span class="icon-wrap d-inline-flex align-items-center justify-content-center">
+                            <iconify-icon icon="lucide:map-pin"></iconify-icon></span>
+                        <p>Store Location: Lincoln- 344, Illinois, Chicago, USA</p>
+                    </div>
+                    <div class="user-info col-lg-8 d-flex justify-content-end align-items-center gap-3">
+                        <div class="lang-dropdown">
+                            <select class="top-bar-select" name="language">
+                                <option value="Eng">English</option>
+                                <option value="Bn">Bangla</option>
+                            </select>
+                        </div>
+                        <div class="currency-dropdown pe-3 me-1">
+                            <select class="top-bar-select" name="currency">
+                                <option value="USD">USD</option>
+                                <option value="BDT">BDT</option>
+                            </select>
+                        </div>
+                        <div class="registration d-flex align-items-center gap-2">
+                            <a href="#">Sign In / Sign Up</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Location Block End-->
+        <!-- Header Middle (nav_top) Start -->
+        <div class="header-middle">
+            <div id="nav_top" class="py-3">
+                <div class="container">
+                    <div class="row align-items-center justify-content-between">
+                        <div class="logo col-lg-3 col-7">
+                            <a href="#" class="d-inline-block">
+                                <img class="img-fluid" src="./assets/images/navLogo.png" alt="Eco Bazar Logo">
+                            </a>
+                        </div>
+                        <div class="search-box col-lg-6 d-none d-lg-block">
+                            <form>
+                                <input type="search" name="search" id="search" placeholder="Search Here">
+                                <button>Search</button>
+                                <span class="icon-wrap">
+                                    <iconify-icon icon="tdesign:search"> </iconify-icon> </span>
+                            </form>
+                        </div>
+                        <div class="cart col-lg-3 d-none d-lg-block">
+                            <div class="cart-parent d-flex align-items-center justify-content-end">
+                                <!-- Heart icon -->
+                                <div class="heart">
+                                    <span class="icon-wrap"><iconify-icon
+                                            icon="solar:heart-linear"></iconify-icon></span>
+                                </div>
+                                <!-- Cart icon -->
+                                <div class="cart-info d-flex align-items-center" data-bs-toggle="offcanvas"
+                                    data-bs-target="#cartsidebar" aria-controls="cartsidebar">
+                                    <div class="cart-icon">
+                                        <span class="icon-wrap"><iconify-icon
+                                                icon="simple-line-icons:handbag"></iconify-icon></span>
+                                        <small>2</small>
+                                    </div>
+                                    <div class="cart-text">
+                                        <span class="d-block">Shopping cart:</span>
+                                        <p class="mb-0">$57.00</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- *OFF Canvas Start -->
+                        <div class="menu d-lg-none col-5 text-end">
+                            <span class="menu-icon icon-wrap d-inline-flex align-items-center justify-content-end"
+                                data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions"
+                                aria-controls="offcanvasWithBothOptions"
+                                style="cursor: pointer; font-size: 24px; padding: 5px;"><iconify-icon
+                                    icon="gg:menu-right"></iconify-icon></span>
+                        </div>
+                        <div class="offcanvas offcanvas-start" data-bs-scroll="true" tabindex="-1"
+                            id="offcanvasWithBothOptions" aria-labelledby="offcanvasWithBothOptionsLabel">
+                            <div class="offcanvas-header">
+                                <div class="logo">
+                                    <a href="#">
+                                        <img src="./assets/images/navLogo.png" alt="Eco Bazar Logo">
+                                    </a>
+                                </div>
+                                <!-- close button -->
+                                <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                                    aria-label="Close"></button>
+                            </div>
+                            <!-- offcanvas body -->
+                            <div class="offcanvas-body">
+                                <ul class="nav nav-tabs" id="myTab" role="tablist">
+                                    <li class="nav-item offcanvas-item" role="presentation">
+                                        <button class="offcanvas-menu-btn nav-link active" id="home-tab"
+                                            data-bs-toggle="tab" data-bs-target="#menu-pane" type="button" role="tab"
+                                            aria-controls="home-tab-pane" aria-selected="true">Menu</button>
+                                    </li>
+                                    <li class="nav-item offcanvas-item" role="presentation">
+                                        <button class="offcanvas-catagory-btn nav-link" id="profile-tab"
+                                            data-bs-toggle="tab" data-bs-target="#catagory-pane" type="button"
+                                            role="tab" aria-controls="profile-tab-pane"
+                                            aria-selected="false">Categories</button>
+                                    </li>
+                                </ul>
+                                <div class="tab-content" id="myTabContent">
+                                    <div class="tab-pane show fade active" id="menu-pane">
+                                        <ul class="offcanvas-menu-ul ">
+                                            <li class="offcanvas-li-sec"><a href="#">Home</a></li>
+                                            <li class="offcanvas-li-sec"><a href="#">Shop</a></li>
+                                            <li class="offcanvas-li-sec"><a href="#">Pages</a></li>
+                                            <li class="offcanvas-li-sec"><a href="#">Blogs</a></li>
+                                            <li class="offcanvas-li-sec"><a href="#" class="text-nowrap">About Us</a>
+                                            </li>
+                                            <li class="offcanvas-li-sec"><a href="#" class="text-nowrap">Contact Us</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="tab-pane fade" id="catagory-pane">
+                                        <ul class="offcanvas-menu-ul">
+                                            <li class="offcanvas-li-sec"><a href="#">Fresh Fruit</a></li>
+                                            <li class="offcanvas-li-sec"><a href="#">Vegetables</a></li>
+                                            <li class="offcanvas-li-sec"><a href="#">Cooking</a></li>
+                                            <li class="offcanvas-li-sec"><a href="#">Snacks</a></li>
+                                            <li class="offcanvas-li-sec"><a href="#">Beverages</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- *OFF Canvas End -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Header Middle (nav_top) End -->
+        <!-- Header Bottom (Navigation) Start -->
+        <div class="header-bottom">
+            <nav class="main-nav navbar navbar-expand-lg d-none d-lg-block">
+                <div class="container">
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="main-nav-ul navbar-nav d-flex align-items-center">
+                            <li class="main-nav-item dropdown all-category  d-flex align-items-center">
+                                <a class="nav-common nav-link  dropdown-toggle d-flex align-items-center justify-content-center"
+                                    href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <span class="nav-icon icon-wrap"><iconify-icon
+                                            icon="ic:round-menu"></iconify-icon></span>
+                                    <span class="nav-all">All Categories</span>
+                                    <span class="nav-icon icon-wrap"><iconify-icon
+                                            icon="tdesign:chevron-down"></iconify-icon></span>
+                                </a>
+                                <!-- drop down menu start -->
+                                <div class="dropdown-first">
+                                    <ul class="offcanvas-menu-ul dropdown-menu dropdown-menu-parent">
+                                        <li class="dropdown-menu-item"><a href="#">Fresh Fruit</a></li>
+                                        <li class="dropdown-menu-item"><a href="#">Vegetables</a></li>
+                                        <li class="dropdown-menu-item"><a href="#">Cooking</a></li>
+                                        <li class="dropdown-menu-item"><a href="#">Snacks</a></li>
+                                        <li class="dropdown-menu-item"><a href="#">Beverages</a></li>
+                                    </ul>
+                                    <!-- dropdown end -->
+                            </li>
+                            <li class="main-nav-item dropdown">
+                                <a class=" nav-common main-nav-text dropdown-toggle d-flex align-items-center" href="#"
+                                    role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <span class="nav-text">Home</span>
+                                    <span class="nav-icon icon-wrap"><iconify-icon
+                                            icon="tdesign:chevron-down"></iconify-icon></span>
+                                </a>
+                                <!-- drop down menu start -->
+                                <div class="dropdown-first">
+                                    <ul class="dropdown-menu dropdown-menu-parent">
+                                        <li><a class="dropdown-item" href="#">Action</a></li>
+                                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                    </ul>
+                                </div>
+                                <!-- dropdown end -->
+                            </li>
+                            <li class="main-nav-item dropdown">
+                                <a class="  nav-common  main-nav-text  dropdown-toggle d-flex align-items-center"
+                                    href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <span class="nav-text">Shop</span>
+                                    <span class="nav-icon icon-wrap"><iconify-icon
+                                            icon="tdesign:chevron-down"></iconify-icon></span>
+                                </a>
+                                <!-- drop down menu start -->
+                                <div class="dropdown-first">
+                                    <ul class="dropdown-menu dropdown-menu-parent">
+                                        <li><a class="dropdown-item" href="#">Action</a></li>
+                                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                    </ul>
+                                </div>
+                                <!-- dropdown end -->
+                            </li>
+                            <li class="main-nav-item dropdown">
+                                <a class="  nav-common  main-nav-text  dropdown-toggle d-flex align-items-center "
+                                    href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <span class="nav-text">Pages</span>
+                                    <span class="nav-icon icon-wrap"><iconify-icon
+                                            icon="tdesign:chevron-down"></iconify-icon></span>
+                                </a>
+                                <!-- drop down menu start -->
+                                <div class="dropdown-first">
+                                    <ul class="dropdown-menu dropdown-menu-parent">
+                                        <li><a class="dropdown-item" href="#">Action</a></li>
+                                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                    </ul>
+                                </div>
+                                <!-- dropdown end -->
+                            </li>
+                            <li class="main-nav-item dropdown">
+                                <a class=" nav-common  main-nav-text  dropdown-toggle d-flex align-items-center"
+                                    href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <span class="nav-text">Blog</span>
+                                    <span class="nav-icon icon-wrap"><iconify-icon
+                                            icon="tdesign:chevron-down"></iconify-icon></span>
+                                </a>
+                                <!-- drop down menu start -->
+                                <div class="dropdown-first">
+                                    <ul class="dropdown-menu ">
+                                        <li><a class="dropdown-item" href="#">Action</a></li>
+                                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                    </ul>
+                                </div>
+                                <!-- dropdown end -->
+                            </li>
+                            <li class="main-nav-item nav-menu-link text-nowrap">
+                                <a class=" nav-common  main-nav-text  d-flex align-items-center " aria-current="page"
+                                    href="#">About Us</a>
+                            </li>
+                            <li class="main-nav-item   nav-menu-link text-nowrap">
+                                <a class=" nav-common main-nav-text nav-text d-flex align-items-center"
+                                    aria-current="page" href="#">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="nav-tel ">
+                        <a class="nav-common d-flex align-items-center justify-content-center text-nowrap"
+                            href="tel:123456789">
+                            <span class="icon-wrap"><iconify-icon
+                                    icon="hugeicons:calling-02"></iconify-icon></span>(219) 555-0114</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <!-- search pop-up -->
+        <section id="searchPopup">
+            <div class="container">
+                <h5 class="text-center mb-4">Trending Products</h5>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 row-cols-xl-4 bg-light align-items-center g-3">
+                    <div class="col">
+                        <div class="search-popup-card">
+                            <div class="search-popup-card-img">
+                                <img class="img-fluid" src="./assets/images/product-image/productImg1.png" alt="">
+                            </div>
+                            <div class="search-popup-card-text d-flex align-items-center justify-content-between">
+                                <div class="search-cart-text">
+                                    <a href="#" class="stretched-link">
+                                        <h4 class="product-name">Chanise Cabbage</h4>
+                                    </a>
+                                    <p class="price">$14.99</p>
+                                    <span class="star-icon">
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+
+                                        </span>
+
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-outline"></iconify-icon>
+                                        </span>
+                                    </span>
+                                </div>
+                                <div class="search-cart-icon">
+                                    <a href="#" class="search-cart-btn d-flex align-items-center gap-2"><span
+                                            class="icon-wrap icon-cart d-flex align-items-center justify-content-center"><iconify-icon
+                                                icon="simple-line-icons:handbag"></iconify-icon></span></a>
+                                </div>
+                            </div>
+                            <a href="#" class="search-popup-wishlist">
+                                <span
+                                    class="icon-wrap icon-heart d-flex align-items-center justify-content-center"><iconify-icon
+                                        icon="ph:heart"></iconify-icon></span></a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="search-popup-card">
+                            <div class="search-popup-card-img">
+                                <img class="img-fluid" src="./assets/images/product-image/productImg2.png" alt="">
+                            </div>
+                            <div class="search-popup-card-text d-flex align-items-center justify-content-between">
+                                <div class="search-cart-text">
+                                    <a href="#" class="stretched-link">
+                                        <h4 class="product-name">Big Potatos</h4>
+                                    </a>
+                                    <p class="price">$14.99</p>
+                                    <span class="star-icon">
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+
+                                        </span>
+
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-outline"></iconify-icon>
+                                        </span>
+                                    </span>
+                                </div>
+                                <div class="search-cart-icon">
+                                    <a href="#" class="search-cart-btn d-flex align-items-center gap-2"><span
+                                            class="icon-wrap icon-cart d-flex align-items-center justify-content-center"><iconify-icon
+                                                icon="simple-line-icons:handbag"></iconify-icon></span></a>
+                                </div>
+                            </div>
+                            <a href="#" class="search-popup-wishlist">
+                                <span
+                                    class="icon-wrap icon-heart d-flex align-items-center justify-content-center"><iconify-icon
+                                        icon="ph:heart"></iconify-icon></span></a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="search-popup-card">
+                            <div class="search-popup-card-img">
+                                <img class="img-fluid" src="./assets/images/product-image/productImg3.png" alt="">
+                            </div>
+                            <div class="search-popup-card-text d-flex align-items-center justify-content-between">
+                                <div class="search-cart-text">
+                                    <a href="#" class="stretched-link">
+                                        <h4 class="product-name">Sweet Corn</h4>
+                                    </a>
+                                    <p class="price">$14.99</p>
+                                    <span class="star-icon">
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+
+                                        </span>
+
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-outline"></iconify-icon>
+                                        </span>
+                                    </span>
+                                </div>
+                                <div class="search-cart-icon">
+                                    <a href="#" class="search-cart-btn d-flex align-items-center gap-2"><span
+                                            class="icon-wrap icon-cart d-flex align-items-center justify-content-center"><iconify-icon
+                                                icon="simple-line-icons:handbag"></iconify-icon></span></a>
+                                </div>
+                            </div>
+                            <a href="#" class="search-popup-wishlist">
+                                <span
+                                    class="icon-wrap icon-heart d-flex align-items-center justify-content-center"><iconify-icon
+                                        icon="ph:heart"></iconify-icon></span></a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="search-popup-card">
+                            <div class="search-popup-card-img">
+                                <img class="img-fluid" src="./assets/images/product-image/productImg4.png" alt="">
+                            </div>
+                            <div class="search-popup-card-text d-flex align-items-center justify-content-between">
+                                <div class="search-cart-text">
+                                    <a href="#" class="stretched-link">
+                                        <h4 class="product-name">Green Capsicum</h4>
+                                    </a>
+                                    <p class="price">$14.99</p>
+                                    <span class="star-icon">
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+
+                                        </span>
+
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-outline"></iconify-icon>
+                                        </span>
+                                    </span>
+                                </div>
+                                <div class="search-cart-icon">
+                                    <a href="#" class="search-cart-btn d-flex align-items-center gap-2"><span
+                                            class="icon-wrap icon-cart d-flex align-items-center justify-content-center"><iconify-icon
+                                                icon="simple-line-icons:handbag"></iconify-icon></span></a>
+                                </div>
+                            </div>
+                            <a href="#" class="search-popup-wishlist">
+                                <span
+                                    class="icon-wrap icon-heart d-flex align-items-center justify-content-center"><iconify-icon
+                                        icon="ph:heart"></iconify-icon></span></a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="search-popup-card">
+                            <div class="search-popup-card-img">
+                                <img class="img-fluid" src="./assets/images/product-image/productImg5.png" alt="">
+                            </div>
+                            <div class="search-popup-card-text d-flex align-items-center justify-content-between">
+                                <div class="search-cart-text">
+                                    <a href="#" class="stretched-link">
+                                        <h4 class="product-name">Green Lettuce</h4>
+                                    </a>
+                                    <p class="price">$14.99</p>
+                                    <span class="star-icon">
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+
+                                        </span>
+
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-outline"></iconify-icon>
+                                        </span>
+                                    </span>
+                                </div>
+                                <div class="search-cart-icon">
+                                    <a href="#" class="search-cart-btn d-flex align-items-center gap-2"><span
+                                            class="icon-wrap icon-cart d-flex align-items-center justify-content-center"><iconify-icon
+                                                icon="simple-line-icons:handbag"></iconify-icon></span></a>
+                                </div>
+                            </div>
+                            <a href="#" class="search-popup-wishlist">
+                                <span
+                                    class="icon-wrap icon-heart d-flex align-items-center justify-content-center"><iconify-icon
+                                        icon="ph:heart"></iconify-icon></span></a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="search-popup-card">
+                            <div class="search-popup-card-img">
+                                <img class="img-fluid" src="./assets/images/product-image/productImg6.png" alt="">
+                            </div>
+                            <div class="search-popup-card-text d-flex align-items-center justify-content-between">
+                                <div class="search-cart-text">
+                                    <a href="#" class="stretched-link">
+                                        <h4 class="product-name">red capsicum</h4>
+                                    </a>
+                                    <p class="price">$14.99</p>
+                                    <span class="star-icon">
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+
+                                        </span>
+
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-outline"></iconify-icon>
+                                        </span>
+                                    </span>
+                                </div>
+                                <div class="search-cart-icon">
+                                    <a href="#" class="search-cart-btn d-flex align-items-center gap-2"><span
+                                            class="icon-wrap icon-cart d-flex align-items-center justify-content-center"><iconify-icon
+                                                icon="simple-line-icons:handbag"></iconify-icon></span></a>
+                                </div>
+                            </div>
+                            <a href="#" class="search-popup-wishlist">
+                                <span
+                                    class="icon-wrap icon-heart d-flex align-items-center justify-content-center"><iconify-icon
+                                        icon="ph:heart"></iconify-icon></span></a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="search-popup-card">
+                            <div class="search-popup-card-img">
+                                <img class="img-fluid" src="./assets/images/product-image/productImg7.png" alt="">
+                            </div>
+                            <div class="search-popup-card-text d-flex align-items-center justify-content-between">
+                                <div class="search-cart-text">
+                                    <a href="#" class="stretched-link">
+                                        <h4 class="product-name">Red Tomato</h4>
+                                    </a>
+                                    <p class="price">$14.99</p>
+                                    <span class="star-icon">
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+
+                                        </span>
+
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-outline"></iconify-icon>
+                                        </span>
+                                    </span>
+                                </div>
+                                <div class="search-cart-icon">
+                                    <a href="#" class="search-cart-btn d-flex align-items-center gap-2"><span
+                                            class="icon-wrap icon-cart d-flex align-items-center justify-content-center"><iconify-icon
+                                                icon="simple-line-icons:handbag"></iconify-icon></span></a>
+                                </div>
+                            </div>
+                            <a href="#" class="search-popup-wishlist">
+                                <span
+                                    class="icon-wrap icon-heart d-flex align-items-center justify-content-center"><iconify-icon
+                                        icon="ph:heart"></iconify-icon></span></a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="search-popup-card">
+                            <div class="search-popup-card-img">
+                                <img class="img-fluid" src="./assets/images/product-image/productImg8.png" alt="">
+                            </div>
+                            <div class="search-popup-card-text d-flex align-items-center justify-content-between">
+                                <div class="search-cart-text">
+                                    <a href="#" class="stretched-link">
+                                        <h4 class="product-name">Red Chili</h4>
+                                    </a>
+                                    <p class="price">$14.99</p>
+                                    <span class="star-icon">
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+
+                                        </span>
+
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-outline"></iconify-icon>
+                                        </span>
+                                    </span>
+                                </div>
+                                <div class="search-cart-icon">
+                                    <a href="#" class="search-cart-btn d-flex align-items-center gap-2"><span
+                                            class="icon-wrap icon-cart d-flex align-items-center justify-content-center"><iconify-icon
+                                                icon="simple-line-icons:handbag"></iconify-icon></span></a>
+                                </div>
+                            </div>
+                            <a href="#" class="search-popup-wishlist">
+                                <span
+                                    class="icon-wrap icon-heart d-flex align-items-center justify-content-center"><iconify-icon
+                                        icon="ph:heart"></iconify-icon></span></a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="search-popup-card">
+                            <div class="search-popup-card-img">
+                                <img class="img-fluid" src="./assets/images/product-image/productImg9.png" alt="">
+                            </div>
+                            <div class="search-popup-card-text d-flex align-items-center justify-content-between">
+                                <div class="search-cart-text">
+                                    <a href="#" class="stretched-link">
+                                        <h4 class="product-name">Chanise Cabbage</h4>
+                                    </a>
+                                    <p class="price">$14.99</p>
+                                    <span class="star-icon">
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+
+                                        </span>
+
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-outline"></iconify-icon>
+                                        </span>
+                                    </span>
+                                </div>
+                                <div class="search-cart-icon">
+                                    <a href="#" class="search-cart-btn d-flex align-items-center gap-2"><span
+                                            class="icon-wrap icon-cart d-flex align-items-center justify-content-center"><iconify-icon
+                                                icon="simple-line-icons:handbag"></iconify-icon></span></a>
+                                </div>
+                            </div>
+                            <a href="#" class="search-popup-wishlist">
+                                <span
+                                    class="icon-wrap icon-heart d-flex align-items-center justify-content-center"><iconify-icon
+                                        icon="ph:heart"></iconify-icon></span></a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="search-popup-card">
+                            <div class="search-popup-card-img">
+                                <img class="img-fluid" src="./assets/images/product-image/productImg10.png" alt="">
+                            </div>
+                            <div class="search-popup-card-text d-flex align-items-center justify-content-between">
+                                <div class="search-cart-text">
+                                    <a href="#" class="stretched-link">
+                                        <h4 class="product-name">Chanise Cabbage</h4>
+                                    </a>
+                                    <p class="price">$14.99</p>
+                                    <span class="star-icon">
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+
+                                        </span>
+
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-outline"></iconify-icon>
+                                        </span>
+                                    </span>
+                                </div>
+                                <div class="search-cart-icon">
+                                    <a href="#" class="search-cart-btn d-flex align-items-center gap-2"><span
+                                            class="icon-wrap icon-cart d-flex align-items-center justify-content-center"><iconify-icon
+                                                icon="simple-line-icons:handbag"></iconify-icon></span></a>
+                                </div>
+                            </div>
+                            <a href="#" class="search-popup-wishlist">
+                                <span
+                                    class="icon-wrap icon-heart d-flex align-items-center justify-content-center"><iconify-icon
+                                        icon="ph:heart"></iconify-icon></span></a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="search-popup-card">
+                            <div class="search-popup-card-img">
+                                <img class="img-fluid" src="./assets/images/product-image/productImg11.png" alt="">
+                            </div>
+                            <div class="search-popup-card-text d-flex align-items-center justify-content-between">
+                                <div class="search-cart-text">
+                                    <a href="#" class="stretched-link">
+                                        <h4 class="product-name">Chanise Cabbage</h4>
+                                    </a>
+                                    <p class="price">$14.99</p>
+                                    <span class="star-icon">
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+
+                                        </span>
+
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-outline"></iconify-icon>
+                                        </span>
+                                    </span>
+                                </div>
+                                <div class="search-cart-icon">
+                                    <a href="#" class="search-cart-btn d-flex align-items-center gap-2"><span
+                                            class="icon-wrap icon-cart d-flex align-items-center justify-content-center"><iconify-icon
+                                                icon="simple-line-icons:handbag"></iconify-icon></span></a>
+                                </div>
+                            </div>
+                            <a href="#" class="search-popup-wishlist">
+                                <span
+                                    class="icon-wrap icon-heart d-flex align-items-center justify-content-center"><iconify-icon
+                                        icon="ph:heart"></iconify-icon></span></a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="search-popup-card">
+                            <div class="search-popup-card-img">
+                                <img class="img-fluid" src="./assets/images/product-image/productImg12.png" alt="">
+                            </div>
+                            <div class="search-popup-card-text d-flex align-items-center justify-content-between">
+                                <div class="search-cart-text">
+                                    <a href="#" class="stretched-link">
+                                        <h4 class="product-name">Chanise Cabbage</h4>
+                                    </a>
+                                    <p class="price">$14.99</p>
+                                    <span class="star-icon">
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+                                        </span>
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-filled"></iconify-icon>
+
+                                        </span>
+
+                                        <span>
+                                            <iconify-icon icon="bitcoin-icons:star-outline"></iconify-icon>
+                                        </span>
+                                    </span>
+                                </div>
+                                <div class="search-cart-icon">
+                                    <a href="#" class="search-cart-btn d-flex align-items-center gap-2"><span
+                                            class="icon-wrap icon-cart d-flex align-items-center justify-content-center"><iconify-icon
+                                                icon="simple-line-icons:handbag"></iconify-icon></span></a>
+                                </div>
+                            </div>
+                            <a href="#" class="search-popup-wishlist">
+                                <span
+                                    class="icon-wrap icon-heart d-flex align-items-center justify-content-center"><iconify-icon
+                                        icon="ph:heart"></iconify-icon></span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </header>
+    <section id="cartSidebar">
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="cartsidebar" aria-labelledby="cartsidebarLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="cartsidebarLabel">Offcanvas right</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                ...
+            </div>
+        </div>
+    </section>
+    <!-- Header Bottom (Navigation) End -->
+    <!-- *Header Part End -->
+    <!-- *Main Part Start -->
+    <main>
+        <section id="heroSection">
+            <div class="hero-slider">
+                <div class="parent-slider">
+                    <div class="container">
+                        <div class="row align-items-center justify-content-between row-cols-1 row-cols-lg-2">
+                            <div class="heroImg d-flex align-items-center ">
+                                <img class="img-fluid" src="./assets/images/banner-img/bannerImg1.png"
+                                    alt=" Eco Bazar Banner Image">
+                            </div>
+                            <div class="heroText text-start">
+                                <p class="welcome-line">Welcome to shopery</p>
+                                <h1>Fresh & Healthy Organic Food</h1>
+                                <p class="shipping-line">Free shipping on all your order. we deliver, you enjoy</p>
+                                <button class="primary-btn btn-main d-flex align-items-center gap-2">Shop Now
+                                    <span
+                                        class="icon-wrap d-flex align-items-center justify-content-center"><iconify-icon
+                                            icon="solar:arrow-right-linear"></iconify-icon></span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="parent-slider">
+                    <div class="container">
+                        <div class="row align-items-center justify-content-between row-cols-1 row-cols-lg-2">
+                            <div class="heroImg d-flex align-items-center ">
+                                <img class="img-fluid" src="./assets/images/banner-img/bannerImg2.png"
+                                    alt=" Eco Bazar Banner Image">
+                            </div>
+                            <div class="heroText text-start">
+                                <p class="welcome-line">Welcome to shopery</p>
+                                <h1>Fresh & Healthy Organic Food</h1>
+                                <p class="shipping-line">Free shipping on all your order. we deliver, you enjoy</p>
+                                <button class="primary-btn btn-main d-flex align-items-center gap-2">Shop Now
+                                    <span
+                                        class="icon-wrap d-flex align-items-center justify-content-center"><iconify-icon
+                                            icon="solar:arrow-right-linear"></iconify-icon></span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="parent-slider">
+                    <div class="container">
+                        <div class="row align-items-center justify-content-between row-cols-1 row-cols-lg-2">
+                            <div class="heroImg d-flex align-items-center ">
+                                <img class="img-fluid" src="./assets/images/banner-img/bannerImg3.png"
+                                    alt=" Eco Bazar Banner Image">
+                            </div>
+                            <div class="heroText text-start">
+                                <p class="welcome-line">Welcome to shopery</p>
+                                <h1>Fresh & Healthy Organic Food</h1>
+                                <p class="shipping-line">Free shipping on all your order. we deliver, you enjoy</p>
+                                <button class="primary-btn btn-main d-flex align-items-center gap-2">Shop Now
+                                    <span
+                                        class="icon-wrap d-flex align-items-center justify-content-center"><iconify-icon
+                                            icon="solar:arrow-right-linear"></iconify-icon></span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+    <!-- *Main Part End -->
+
+    <!-- *Mobile Footer Part Start -->
+    <section id="mobileFooter" class="d-lg-none">
+        <div class="mobile-footer-search-icon d-flex align-items-center justify-content-center ">
+            <span class="mobile-footer-search d-flex align-items-center justify-content-center"><iconify-icon
+                    icon="tdesign:search"></iconify-icon></span>
+        </div>
+    </section>
+    <!-- *Footer Part End -->
+
+    <!-- jQuery JS -->
+    <script src="./assets/js/jquery-3.7.1.min.js"></script>
+    <!-- Slick JS -->
+    <script src="./assets/js/slick.min.js"></script>
+    <!-- Iconify Icon -->
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+    <!-- Bootstrap js -->
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+    <!-- Main JS -->
+    <script src="./assets/js/app.js"></script>
+</body>
+
+</html>

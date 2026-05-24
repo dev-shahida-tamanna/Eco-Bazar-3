@@ -1,0 +1,53 @@
+@media (max-width: 991px) { 
+    /* *Header Styles Start */
+
+    header .header-top  {
+        display: none;
+    }   
+
+    /* nav_top Bar */
+
+    #nav_top {
+        box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    }
+
+    #nav_top .logo img {
+        max-width: 130px;
+        width: 100%;
+        height: auto;
+    }
+
+    #nav_top .search-box, #nav_top .cart {
+        display: none;
+    }
+
+     #searchPopup {
+        padding: 20px 0;
+        max-height: 85vh;
+    }
+    .search-popup-head .popup-title {
+        font-size: 16px;
+
+    }
+
+     #searchPopup .search-popup-card-text .product-name {
+        font-size: 18px; 
+    }
+
+    #searchPopup .search-popup-card-text .price {
+        font-size: 20px;
+    }
+
+    #searchPopup .search-popup-card-text .star-icon span {
+        width: 22px; 
+        height: 22px;
+        font-size: 18px;
+    }
+    /* nav_top Bar end */
+      /* *Header Styles End */
+
+      #heroSection {
+        padding: 80px 0;
+        margin-bottom: 20px;
+      }
+}
